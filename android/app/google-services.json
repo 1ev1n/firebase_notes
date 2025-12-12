@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566551496800",
+    "project_id": "notes-flutter-grigorev",
+    "storage_bucket": "notes-flutter-grigorev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566551496800:android:59ecab072bc03be8921b05",
+        "android_client_info": {
+          "package_name": "com.example.firebase_notes_app_grigorev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACd7JHmYfBoaMQGAsdS66Vr5c_cSdws9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
